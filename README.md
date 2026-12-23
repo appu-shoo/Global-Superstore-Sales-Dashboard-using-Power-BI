@@ -42,7 +42,7 @@ This project presents an interactive sales analytics dashboard developed using *
 - `Dataset/` — Original Global Superstore dataset (`global_superstore_2016.xlsx`)
 - `PowerBI_Report/` — Complete editable Power BI report (`Global_Sales.pbix`)
 - `Dashboard_Screenshots/` — Screenshots of dashboard pages
-- `Exported_Report/` — PDF version of the report
+- `Exported_Report/` — PDF version of the report (`Global_Sales.pdf`)
 
 ## How to Use
 
